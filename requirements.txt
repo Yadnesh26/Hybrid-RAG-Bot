@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain_community
+langchain_huggingface
+langchain-text-splitters
+langchain-core
+langchain-ollama
+chromadb
+pdfplumber
+sentence-transformers
+pytesseract
+pillow
+pandas

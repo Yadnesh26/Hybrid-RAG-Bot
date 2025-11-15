@@ -1,0 +1,38 @@
+<dataroot>
+  <chart_title>Regional Sales Comparison for Top 5 Games</chart_title>
+  <game>
+    <name>Wii Sports</name>
+    <NA_Sales>41.36</NA_Sales>
+    <EU_Sales>28.98</EU_Sales>
+    <JP_Sales>3.77</JP_Sales>
+    <Other_Sales>8.45</Other_Sales>
+  </game>
+  <game>
+    <name>Super Mario Bros.</name>
+    <NA_Sales>29.08</NA_Sales>
+    <EU_Sales>3.58</EU_Sales>
+    <JP_Sales>6.81</JP_Sales>
+    <Other_Sales>0.77</Other_Sales>
+  </game>
+  <game>
+    <name>Mario Kart Wii</name>
+    <NA_Sales>15.68</NA_Sales>
+    <EU_Sales>12.76</EU_Sales>
+    <JP_Sales>3.79</JP_Sales>
+    <Other_Sales>3.29</Other_Sales>
+  </game>
+  <game>
+    <name>Wii Sports Resort</name>
+    <NA_Sales>15.61</NA_Sales>
+    <EU_Sales>10.93</EU_Sales>
+    <JP_Sales>3.28</JP_Sales>
+    <Other_Sales>2.95</Other_Sales>
+  </game>
+  <game>
+    <name>Pokemon Red/Pokemon Blue</name>
+    <NA_Sales>11.27</NA_Sales>
+    <EU_Sales>8.89</EU_Sales>
+    <JP_Sales>10.22</JP_Sales>
+    <Other_Sales>1.00</Other_Sales>
+  </game>
+</dataroot>
